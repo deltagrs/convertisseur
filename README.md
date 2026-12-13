@@ -20,6 +20,8 @@ Petit projet réalisé pour le TP GitHub du cours Culture Numérique 3 (EPF). Le
 - Git et GitHub
 
 ## Lancer le programme
+Le code se trouve dans le dossier src/. Il faut avoir Python 3 installé. Ouvrir un terminal à la racine du dépôt puis taper :
 ```
+cd src
 python main.py
 ```
